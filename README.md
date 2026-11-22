@@ -70,7 +70,8 @@ Každý zásah v minulosti vyvoláva kaskádovú kvantovú rezonanciu, ktorá ok
 
 ### Lokálne spustenie
 ```bash
-git clone [https://github.com/vladimir190-cmyk/chrono.git](https://github.com/vladimir190-cmyk/chrono.git)
+git clone https://github.com/vladimir190-cmyk/chrono.git
+
 cd chrono
 # Otvorte súbor index.html v prehliadači alebo cez lokálny server (napr. VS Code Live Server)
 
