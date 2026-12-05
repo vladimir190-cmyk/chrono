@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vladimir190-cmyk.github.io/chrono/sitemap.xml
