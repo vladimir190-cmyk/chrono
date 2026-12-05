@@ -1,0 +1,7 @@
+# CHRONO-POLYHEDRON 3000: Supernova Edition
+
+> 3D kvantový hlavolam v galaxii M31 Andromeda s časovými dimenziami t-1, t0 a t+1 a úrovňou Level 5: Champion Hyper-Sphere (300 uzlov).
+
+- Hra: https://vladimir190-cmyk.github.io/chrono/
+- Zdrojový kód: https://github.com/vladimir190-cmyk/chrono
+- Autor: Vladimír Kolárik
